@@ -1,0 +1,94 @@
+/* NAVBAR BASE */
+.navbar {
+  display: flex;
+  align-items: center;
+  padding: 14px 32px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  backdrop-filter: blur(10px);
+}
+
+/* THEMES */
+.navbar.dark {
+  background: rgba(2, 6, 23, 0.95);
+  color: #e5e7eb;
+}
+
+.navbar.light {
+  background: rgba(241, 245, 249, 0.95);
+  color: #020617;
+}
+
+/* LEFT */
+.nav-left .logo {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #38bdf8;
+}
+
+/* CENTER LINKS */
+.nav-center {
+  display: flex;
+  gap: 22px;
+  margin-left: 40px;
+}
+
+.nav-center a {
+  text-decoration: none;
+  font-size: 0.9rem;
+  color: inherit;
+  opacity: 0.85;
+  padding-bottom: 4px;
+}
+
+.nav-center a.active {
+  opacity: 1;
+  border-bottom: 2px solid #38bdf8;
+}
+
+/* RIGHT */
+.nav-right {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+/* ICON BUTTON */
+.icon-btn {
+  background: none;
+  border: none;
+  font-size: 1.1rem;
+  cursor: pointer;
+  color: inherit;
+}
+
+/* BUTTONS */
+.btn {
+  padding: 7px 14px;
+  border-radius: 10px;
+  font-size: 0.85rem;
+  text-decoration: none;
+  transition: 0.25s ease;
+}
+
+/* SIGN IN */
+.btn.ghost {
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  color: inherit;
+}
+
+.navbar.light .btn.ghost {
+  border-color: rgba(0, 0, 0, 0.2);
+}
+
+/* SIGN UP */
+.btn.primary {
+  background: linear-gradient(90deg, #38bdf8, #6366f1);
+  color: white;
+}
+
+.btn.primary:hover {
+  opacity: 0.9;
+}
